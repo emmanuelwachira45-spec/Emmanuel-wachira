@@ -43,7 +43,7 @@ def greet(name):
 ## Exercise 8
 The jouurney of a thousand miles starts with a single step
 ## Bonus
-Hi, I'm Alex! I'm currently learning to code and using Git for version control. My main goal for this semester is to become comfortable with the command line. A useful tip I learned recently is to use git status frequently. Here are a few of my current focuses:
+Hi, I'm Emmanuel Wachira I'm currently learning to code and using Git for version control. My main goal for this semester is to become comfortable with the command line. A useful tip I learned recently is to use git status frequently. Here are a few of my current focuses:
 Practicing markdown
 learning more about github
 Consistency is more important than intensity.
